@@ -44,9 +44,6 @@ A powerful, feature-rich task management application built with Node.js and Vani
 
 1.  **Clone the repository** (or download the source code).
 2.  **Navigate to the project directory**:
-    ```bash
-    cd Antigravity
-    ```
 3.  **Install dependencies**:
     ```bash
     npm install
