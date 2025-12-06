@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CountDown App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="/" class="back-link">← Back to Tasks</a>
+                <h1>CountDown App</h1>
+            </div>
+            <p class="subtitle">Manage multiple timers at once.</p>
+        </header>
+
+        <div class="add-countdown-form">
+            <input type="text" id="countdown-label" placeholder="Timer Label (e.g., Focus Session)" class="todo-input">
+            <div class="duration-inputs">
+                <input type="number" id="days-input" placeholder="Days" min="0" class="time-input">
+                <input type="number" id="hours-input" placeholder="Hours" min="0" class="time-input">
+                <input type="number" id="minutes-input" placeholder="Minutes" min="0" max="59" class="time-input">
+                <input type="number" id="seconds-input" placeholder="Seconds" min="0" max="59" class="time-input">
+            </div>
+            <div class="form-buttons">
+                <button id="add-countdown-btn" class="add-btn">Add Timer</button>
+                <button id="clear-all-btn" class="clear-all-btn">Clear All</button>
+            </div>
+        </div>
+
+        <div id="countdowns-list" class="countdowns-grid">
+            <!-- Countdowns will be added here -->
+        </div>
+    </div>
+    <script src="countdown.js"></script>
+</body>
+
+</html>
