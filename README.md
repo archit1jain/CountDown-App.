@@ -48,6 +48,7 @@ A powerful, feature-rich task management application built with Node.js and Vani
     ```bash
     npm install
     ```
+    *This will install all necessary node modules listed in `package.json`.*
 
 ## ▶️ Usage
 
